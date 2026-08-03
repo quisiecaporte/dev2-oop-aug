@@ -1,0 +1,26 @@
+CREATE TABLE users (
+	id int(11) NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    first_name varchar(50) NOT NULL,
+    last_name varchar(50) NOT NULL,
+    username varchar(15) NOT NULL,
+    password varchar(255) NOT NULL,
+    photo varchar(255) DEFAULT NULL
+)
+
+
+
+>>>>   $_FILES is a superglobal associative array in PHP
+	that holds information about uploaded files.
+>>>>   $_FILES[][] is a 2d associative array.
+
+**** SAMPLE *****
+
+$_FILES = [
+ 	'photo' = [ 
+		'name' 		=> 'dog.jpeg',		--> Original name
+		'tmp_name'	=> '/tmp/php....'	--> Temporary file/location on server
+		'type'		=> 'image/jpeg'
+		'size'		=> '24000'			--> File size in bytes
+		'error'		=> 0				--> 0 means no error
+	]
+];
